@@ -12,13 +12,53 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
-        appBar: AppBar(
-          title: const Text('ChatFlow'),
-          backgroundColor: Colors.green,
+          
+        body: Container(
+            decoration: BoxDecoration(
+        gradient: LinearGradient(
+      colors: [
+        Color.fromARGB(201, 76, 175, 79),
+        Color.fromARGB(206, 0, 150, 135),
+      ],
+      begin: Alignment.topCenter,
+      end: Alignment.bottomCenter,
+    ),
+  ),
+  child: Center(
+    child: Column(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        const Text(
+          '💬',
+          style: TextStyle(
+            fontSize: 80,
+          ),
         ),
-        body: const Center(
-          child: Text('Bienvenue dans notre application de discussion'),
+
+        const SizedBox(height: 20),
+
+        const Text(
+          'ChatFlow',
+          style: TextStyle(
+            fontSize: 32,
+            fontWeight: FontWeight.bold,
+            color: Colors.white,
+          ),
         ),
+
+        const SizedBox(height: 10),
+
+        const Text(
+          'Votre messagerie moderne',
+          style: TextStyle(
+            fontSize: 16,
+            color: Colors.white70,
+          ),
+        ),
+      ],
+    ),
+  ),
+),
       ),
     );
   }
