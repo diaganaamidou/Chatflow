@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "213063277442",
+    "project_id": "chat-flow-project",
+    "storage_bucket": "chat-flow-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:213063277442:android:8273d57463059976728d9b",
+        "android_client_info": {
+          "package_name": "com.example.chatflow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_fOsVvafYxFVy9guFxG3XZ7UjjIsbOJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
