@@ -1,12 +1,13 @@
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:riverpod_annotation/riverpod_annotation.dart';
 import '../services/auth_service.dart';
+import 'package:firebase_auth/firebase_auth.dart';
 
-final authServiceProvider = Provider<AuthService>((ref) {
-  return AuthService();
-});
+part 'auth_provider.g.dart';
 
-final authStateProvider = StreamProvider((ref) {
-  final authService = ref.watch(authServiceProvider);
+@riverpod
+AuthService authService(AuthServiceRef ref) => AuthService();
 
-  return authService.authStateChanges;
-});
+@riverpod
+Stream<User?> authState(AuthStateRef ref) {
+  return ref.watch(authServiceProvider).authStateChanges;
+}

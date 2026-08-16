@@ -7,7 +7,6 @@ class AuthService {
 
   Stream<User?> get authStateChanges => _auth.authStateChanges();
 
-  // Connexion
   Future<UserCredential> login({
     required String email,
     required String password,
@@ -18,7 +17,6 @@ class AuthService {
     );
   }
 
-  // Inscription
   Future<UserCredential> register({
     required String email,
     required String password,
@@ -29,7 +27,14 @@ class AuthService {
     );
   }
 
-  // Déconnexion
+  Future<void> sendEmailVerification() async {
+    final user = _auth.currentUser;
+
+    if (user != null && !user.emailVerified) {
+      await user.sendEmailVerification();
+    }
+  }
+
   Future<void> logout() async {
     await _auth.signOut();
   }
